@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad | GUYEM</title>
+  <style>
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.6; margin: 0; color: #201a17; background: #fffaf4; }
+    main { max-width: 900px; margin: 0 auto; padding: 32px 20px 56px; }
+    h1, h2 { line-height: 1.25; color: #442016; }
+    h1 { margin-bottom: 4px; }
+    a { color: #7a341e; }
+    table { border-collapse: collapse; width: 100%; margin: 16px 0; background: #fff; }
+    th, td { border: 1px solid #ead8c7; padding: 10px; text-align: left; vertical-align: top; }
+    th { background: #f7eadc; }
+    .muted { color: #6f6259; }
+    .notice { background: #f7eadc; border-left: 4px solid #9a4b28; padding: 12px 16px; }
+    nav { margin: 16px 0 28px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de privacidad de GUYEM</h1>
+    <p class="muted">Fecha de vigencia: 6 de julio de 2026</p>
+    <nav>
+      <a href="../index.html">Inicio</a> ·
+      <a href="privacy.html">English</a> ·
+      <a href="terminos.html">Términos de uso</a>
+    </nav>
+
+    <p>GUYEM es una audioguía histórica geolocalizada para Cusco. Esta política explica qué datos tratamos, para qué los usamos y qué derechos tienes. Está redactada para cumplir con la Ley N.° 29733 de Protección de Datos Personales del Perú, su reglamento, el GDPR cuando resulte aplicable y las políticas de Google Play.</p>
+
+    <div class="notice">
+      <strong>Resumen claro:</strong> GUYEM no exige registro con nombre, correo ni teléfono. Usamos ubicación precisa para activar historias cercanas, incluso con la app cerrada si das permiso. Dentro de museos no usamos GPS interior: eliges puntos manualmente sobre un mini-mapa.
+    </div>
+
+    <h2>1. Responsable del tratamiento</h2>
+    <p>El responsable del tratamiento de datos es <strong>Frank Axel Quispe</strong>, desarrollador personal de GUYEM, con domicilio de referencia en Cusco, Perú.</p>
+    <p>Contacto para privacidad y derechos de datos: <a href="mailto:guyem.app@gmail.com">guyem.app@gmail.com</a>.</p>
+
+    <h2>2. Qué datos tratamos</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Dato</th>
+          <th>Para qué lo usamos</th>
+          <th>Proveedor o sistema</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Ubicación precisa del dispositivo, incluida ubicación en segundo plano si la autorizas</td>
+          <td>Detectar que estás cerca de un punto histórico y enviarte una notificación de descubrimiento a unos 10-20 metros.</td>
+          <td>Procesamiento local del dispositivo y geocercas nativas del sistema operativo.</td>
+        </tr>
+        <tr>
+          <td>Identificador anónimo de usuario</td>
+          <td>Guardar progreso, medallas, compras restaurables y contenido desbloqueado sin pedir una cuenta con correo.</td>
+          <td>Supabase Auth.</td>
+        </tr>
+        <tr>
+          <td>Progreso de escucha y medallas</td>
+          <td>Recordar qué historias escuchaste, sincronizar progreso y mostrar tu colección.</td>
+          <td>Supabase y almacenamiento local offline.</td>
+        </tr>
+        <tr>
+          <td>Información de compras dentro de la app</td>
+          <td>Verificar y restaurar compras como Cusco Completo o Qorikancha Completo.</td>
+          <td>Google Play Billing y RevenueCat.</td>
+        </tr>
+        <tr>
+          <td>Eventos de uso de la app</td>
+          <td>Entender uso agregado, por ejemplo onboarding completado, historia reproducida, paywall visto o museo abierto.</td>
+          <td>PostHog.</td>
+        </tr>
+        <tr>
+          <td>Registros de fallos y errores técnicos</td>
+          <td>Detectar crashes, mejorar estabilidad y corregir errores.</td>
+          <td>Sentry.</td>
+        </tr>
+        <tr>
+          <td>Archivos descargados offline</td>
+          <td>Permitir que audios, mapas y mini-mapas funcionen sin conexión.</td>
+          <td>Almacenamiento local del dispositivo.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>No solicitamos nombre, número de documento, correo electrónico, teléfono ni una cuenta obligatoria para usar el MVP de GUYEM.</p>
+
+    <h2>3. Permisos del dispositivo</h2>
+    <p><strong>Ubicación precisa y en segundo plano.</strong> GUYEM necesita este permiso para avisarte cuando estés cerca de una historia, aunque no tengas la app abierta. Si no das el permiso, puedes abrir el mapa y reproducir contenido manualmente, pero la experiencia de descubrimiento automático será limitada.</p>
+    <p><strong>Notificaciones.</strong> Las usamos para avisarte cuando encuentras un lugar con historia y para mensajes relacionados con descargas offline. Puedes desactivarlas desde la configuración del sistema.</p>
+    <p><strong>Almacenamiento local.</strong> Guardamos audios, mapas y progreso offline en tu dispositivo para que la app funcione sin señal.</p>
+    <p><strong>Museos.</strong> Dentro de museos no usamos GPS interior. El usuario navega manualmente en un mini-mapa con puntos numerados.</p>
+
+    <h2>4. Base legal</h2>
+    <ul>
+      <li><strong>Consentimiento:</strong> ubicación precisa, ubicación en segundo plano, notificaciones y analítica cuando corresponda.</li>
+      <li><strong>Ejecución de contrato:</strong> procesamiento de compras, restauración de productos y entrega de contenido premium.</li>
+      <li><strong>Interés legítimo:</strong> seguridad, prevención de abuso, corrección de errores y mejora del servicio con datos técnicos y agregados.</li>
+      <li><strong>Cumplimiento legal:</strong> atención de solicitudes de derechos, obligaciones de plataformas y requerimientos válidos de autoridad competente.</li>
+    </ul>
+
+    <h2>5. Servicios de terceros</h2>
+    <p>GUYEM usa proveedores necesarios para operar la app. Cada proveedor procesa datos según sus propias políticas:</p>
+    <ul>
+      <li>Supabase: autenticación anónima, base de datos y reglas de seguridad.</li>
+      <li>Cloudflare R2: almacenamiento y entrega de audios, imágenes, videos y mapas.</li>
+      <li>Google Play: distribución de la app, pagos y compras dentro de la app.</li>
+      <li>RevenueCat: gestión y verificación de compras.</li>
+      <li>Sentry: reporte de errores y crashes.</li>
+      <li>PostHog: analítica de uso del producto.</li>
+    </ul>
+
+    <h2>6. Transferencias internacionales</h2>
+    <p>Algunos proveedores pueden procesar datos fuera del Perú. Al usar GUYEM y aceptar esta política, autorizas dichas transferencias internacionales cuando sean necesarias para prestar el servicio, mantener la seguridad, procesar compras, analizar uso o corregir errores, conforme a la Ley N.° 29733 y su reglamento.</p>
+
+    <h2>7. Retención</h2>
+    <p>Conservamos los datos solo durante el tiempo necesario para las finalidades descritas. El progreso, medallas y compras se mantienen mientras exista el identificador anónimo asociado al usuario o mientras debamos conservar la información por obligaciones de plataforma o legales. Los registros técnicos de errores se conservan por periodos limitados necesarios para diagnosticar fallos. Puedes solicitar eliminación escribiendo a <a href="mailto:guyem.app@gmail.com">guyem.app@gmail.com</a>.</p>
+
+    <h2>8. Tus derechos</h2>
+    <p>En Perú puedes ejercer derechos ARCO: acceso, rectificación, cancelación y oposición. Si el GDPR aplica a tu caso, también puedes solicitar supresión, limitación, portabilidad y oposición al tratamiento, además de reclamar ante una autoridad de protección de datos.</p>
+    <p>Para ejercer derechos, escribe a <a href="mailto:guyem.app@gmail.com">guyem.app@gmail.com</a> indicando tu solicitud y un medio para responderte. Podremos pedir información mínima para verificar que la solicitud corresponde al usuario afectado, sin solicitar datos excesivos.</p>
+
+    <h2>9. Menores de edad</h2>
+    <p>GUYEM no está dirigida a menores de 13 años. Si tomamos conocimiento de que hemos tratado datos de un menor sin consentimiento válido, tomaremos medidas razonables para eliminarlos.</p>
+
+    <h2>10. Seguridad</h2>
+    <p>Usamos HTTPS, reglas de seguridad en Supabase, control de acceso por productos comprados y URLs firmadas para contenido premium cuando corresponda. Ningún sistema es perfecto, pero aplicamos medidas razonables para proteger los datos frente a acceso no autorizado.</p>
+
+    <h2>11. Registro de banco de datos</h2>
+    <p>El titular evaluará la inscripción del banco de datos personales ante la Autoridad Nacional de Protección de Datos Personales del Perú conforme evolucione el volumen y naturaleza del tratamiento. Esta política no sustituye asesoría legal formal.</p>
+
+    <h2>12. Cambios a esta política</h2>
+    <p>Podemos actualizar esta política para reflejar cambios en la app, proveedores o requisitos legales. Publicaremos la versión vigente en esta URL y, si el cambio es relevante, lo comunicaremos dentro de la app.</p>
+
+    <h2>13. Contacto</h2>
+    <p>Para consultas de privacidad, derechos de datos o eliminación de información, escribe a <a href="mailto:guyem.app@gmail.com">guyem.app@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
